@@ -38,7 +38,7 @@ h4.api-name { font-size: 17px; }
 
 /* ---- Docs: a sidebar of pages, the article, and its contents. */
 
-body.docs .page { max-width: 1240px; }
+body.docs .page { max-width: 1240px; width: 100%; margin: 0 auto; }
 .docs-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr) 190px; gap: 40px; align-items: start; }
 .docs-nav, .docs-toc { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow: auto; font-size: 15px; }
 .docs-nav ul, .docs-toc ul { list-style: none; margin: 0; padding: 0; }
