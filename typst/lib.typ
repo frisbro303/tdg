@@ -15,4 +15,5 @@
 #import "src/themes/blog.typ"
 #import "src/themes/docs.typ"
 #import "src/api.typ": python-api, api
+#import "src/links.typ": code-links
 #import "src/components.typ": widget, theorem-kind, theorem, lemma, proposition, corollary, definition, example, proof, responsive, callout, source-code, themed-image
